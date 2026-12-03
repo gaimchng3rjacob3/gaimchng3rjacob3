@@ -10,7 +10,8 @@ It started as personal exploration and has grown into something real and alive.
 
 ### Current public work
 - [EdenKey Vision](https://github.com/gaimchng3rjacob3/tmitecrypto/blob/main/notes/edenkey-vision.md)
-- [Threat Model & Awareness](https://github.com/gaimchng3rjacob3/tmitecrypto/blob/main/notes/threat-model.md) — practical observations on spam tokens, phishing, and wallet safety
+- [Security Awareness Summary](https://github.com/gaimchng3rjacob3/tmitecrypto/blob/main/notes/security-awareness.md) — high-level principles and practical habits for safer crypto exploration
+- [Observed Threat Patterns](https://github.com/gaimchng3rjacob3/tmitecrypto/blob/main/notes/threat-model.md) — public observations on spam tokens and phishing
 - Main repository: [tmitecrypto](https://github.com/gaimchng3rjacob3/tmitecrypto)
 
 The goal is simple: build something meaningful while helping people avoid the common traps that exist in crypto today.
